@@ -1,2 +1,2 @@
 # SimonSays
-This is SimonSays Game 
+This is SimonSays Game .
